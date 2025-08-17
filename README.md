@@ -1,4 +1,5 @@
- I have developed this one with nextJs and Ts so you can add more page into it if you want to and this project is responsive and modern 
+ I have developed this one with nextJs and Ts so you can add more page into it if you want to and this project is responsive and modern <br><br> 
+ <br><br>
 <img width="1917" height="1077" alt="Screenshot 2025-08-17 194319" src="https://github.com/user-attachments/assets/8b793ce4-1032-46c9-8fba-e75063e01e6f" /> 
 <img width="1917" height="1062" alt="Screenshot 2025-08-17 194339" src="https://github.com/user-attachments/assets/7897824a-30c5-41af-bd08-95357e760bd9" />
 <img width="1917" height="1075" alt="Screenshot 2025-08-17 194402" src="https://github.com/user-attachments/assets/019d1cdf-2547-4e4f-9a2f-666faaf1cf26" />

@@ -1,26 +1,286 @@
+/* global.css */
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400&display=swap');
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+#root {
+    background: #0D0A14;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Define font faces first */
+@layer base {
+    /* Import from Google Fonts */
+
+    /* Define the variables */
+    :root {
+        --font-sora: 'Sora', sans-serif;
+        --font-code: 'Fira Code', monospace;
+        --font-grotesk: 'Space Grotesk', sans-serif;
+    }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+    /* Color Palette */
+    --color-color-1: #AC6AFF;
+    --color-color-2: #FFC876;
+    --color-color-3: #FF776F;
+    --color-color-4: #7ADB78;
+    --color-color-5: #858DFF;
+    --color-color-6: #FF98E2;
+
+    --color-stroke-1: #26242C;
+
+    --color-n-1: #FFFFFF;
+    --color-n-2: #CAC6DD;
+    --color-n-3: #ADA8C3;
+    --color-n-4: #757185;
+    --color-n-5: #3F3A52;
+    --color-n-6: #252134;
+    --color-n-7: #15131D;
+    --color-n-8: #0E0C15;
+    --color-n-9: #474060;
+    --color-n-10: #43435C;
+    --color-n-11: #1B1B2E;
+    --color-n-12: #2E2A41;
+    --color-n-13: #6C7275;
+
+    /* Font Families */
+    --font-family-sans: 'Sora', ui-sans-serif, system-ui, sans-serif;
+    --font-family-code: 'Fira Code', ui-monospace, monospace;
+    --font-family-grotesk: 'Space Grotesk', ui-sans-serif, sans-serif;
+
+    /* Spacing */
+    --spacing-0\.25: 0.0625rem;
+    --spacing-7\.5: 1.875rem;
+    --spacing-15: 3.75rem;
+
+    /* Opacity */
+    --opacity-15: 0.15;
+
+    /* Transition */
+    --transition-duration-default: 200ms;
+    --transition-timing-function-default: linear;
+
+    /* Z-Index */
+    --z-index-1: 1;
+    --z-index-2: 2;
+    --z-index-3: 3;
+    --z-index-4: 4;
+    --z-index-5: 5;
+
+    /* Borders */
+    --border-width-default: 0.0625rem;
+
+    /* Letter Spacing */
+    --letter-spacing-tagline: 0.15em;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Background Images */
+@layer utilities {
+    .bg-radial-gradient {
+        --tw-gradient-from: transparent;
+        --tw-gradient-to: transparent;
+        --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        background-image: radial-gradient(var(--tw-gradient-stops));
+    }
+
+    .bg-conic-gradient {
+        background-image: conic-gradient(from 225deg, #FFC876, #79FFF7, #9F53FF, #FF98E2, #FFC876);
+    }
+
+    .bg-benefit-card-1 { background-image: url(../../public/assets/benefits/card-1.svg); }
+    .bg-benefit-card-2 { background-image: url(../../public/assets/benefits/card-2.svg); }
+    .bg-benefit-card-3 { background-image: url(../../public/assets/benefits/card-3.svg); }
+    .bg-benefit-card-4 { background-image: url(../../public/assets/benefits/card-4.svg); }
+    .bg-benefit-card-5 { background-image: url(../../public/assets/benefits/card-5.svg); }
+    .bg-benefit-card-6 { background-image: url(../../public/assets/benefits/card-6.svg); }
+}
+
+/* Base Styles */
+@layer base {
+    :root {
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    }
+    :root {
+        background: #0D0A14;
+    }
+}
+
+/* Components */
+@layer components {
+    .container {
+        width: 100%;
+        max-width: 77.5rem;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+
+        @media (min-width: 768px) {
+            padding-left: 2.5rem;
+            padding-right: 2.5rem;
+        }
+
+        @media (min-width: 1024px) {
+            padding-left: 3.75rem;
+            padding-right: 3.75rem;
+        }
+
+        @media (min-width: 1280px) {
+            max-width: 87.5rem;
+        }
+    }
+
+    .h1 {
+        font-weight: 600;
+        font-size: 2.5rem;
+        line-height: 3.25rem;
+
+        @media (min-width: 768px) {
+            font-size: 2.75rem;
+            line-height: 3.75rem;
+        }
+
+        @media (min-width: 1024px) {
+            font-size: 3.25rem;
+            line-height: 4.0625rem;
+        }
+
+        @media (min-width: 1280px) {
+            font-size: 3.75rem;
+            line-height: 4.5rem;
+        }
+    }
+
+    .h2 {
+        font-size: 1.75rem;
+        line-height: 2.5rem;
+
+        @media (min-width: 768px) {
+            font-size: 2rem;
+            line-height: 2.5rem;
+        }
+
+        @media (min-width: 1024px) {
+            font-size: 2.5rem;
+            line-height: 3.5rem;
+        }
+
+        @media (min-width: 1280px) {
+            font-size: 3rem;
+            line-height: 1.25;
+        }
+    }
+
+    .h3 {
+        font-size: 2rem;
+        line-height: 1.5;
+
+        @media (min-width: 768px) {
+            font-size: 2.5rem;
+        }
+    }
+
+    .h4 {
+        font-size: 2rem;
+        line-height: 1.5;
+    }
+
+    .h5 {
+        font-size: 1.5rem;
+        line-height: 1.5;
+    }
+
+    .h6 {
+        font-weight: 600;
+        font-size: 1.125rem;
+        line-height: 2rem;
+    }
+
+    .body-1 {
+        font-size: 0.875rem;
+        line-height: 1.5rem;
+
+        @media (min-width: 768px) {
+            font-size: 1rem;
+            line-height: 1.75rem;
+        }
+
+        @media (min-width: 1024px) {
+            font-size: 1.25rem;
+            line-height: 2rem;
+        }
+    }
+
+    .body-2 {
+        font-weight: 300;
+        font-size: 0.875rem;
+        line-height: 1.5rem;
+
+        @media (min-width: 768px) {
+            font-size: 1rem;
+        }
+    }
+
+    .caption {
+        font-size: 0.875rem;
+    }
+
+    .tagline {
+        font-family: var(--font-family-grotesk);
+        font-weight: 300;
+        font-size: 0.75rem;
+        letter-spacing: var(--letter-spacing-tagline);
+        text-transform: uppercase;
+    }
+
+    .quote {
+        font-family: var(--font-family-code);
+        font-size: 1.125rem;
+        line-height: 1.5;
+    }
+
+    .button {
+        font-family: var(--font-family-code);
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+}
+
+@layer utilities {
+    /* Background Images */
+    .bg-radial-gradient {
+        --tw-gradient-from: transparent;
+        --tw-gradient-to: transparent;
+        --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        background-image: radial-gradient(var(--tw-gradient-stops));
+    }
+
+    /* [Other background utilities remain the same] */
+
+    /* Tap Highlight Color */
+    .tap-highlight-transparent {
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    }
+
+    /* Alternative if you want it applied globally */
+    .no-tap-highlight {
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+/* Base Styles */
+@layer base {
+    /* Apply to all interactive elements by default */
+    a, button, [role="button"], input, textarea, select {
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    }
+
+    /* Or apply to the entire document */
+    html {
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    }
 }

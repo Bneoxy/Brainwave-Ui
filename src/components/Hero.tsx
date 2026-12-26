@@ -32,7 +32,7 @@ const Hero = () => {
 
             <div className={"container relative"} ref={parallaxRef}>
             <div className={"relative z-1 max-w-[62rem] mx-auto text-center mb-[4rem] md:mb-20 lg:mb-[6rem]"}>
-                <h1 className={"h1 mb-2 z-5"}>Explore the Possibilities Of Ai Chatting With BrainWave robot
+                <h1 className={"h1 mb-2 z-5"}>Explore Nevermore the Possibilities Of Ai Chatting With BrainWave robot
                 <span className={"inline-block h1 relative"}>Brainwave<Image src={curve} alt={"curve"} width={624} height={28}
                                                                           className={"absolute top-full left-0 w-full xl:-mt-1"}/></span>
 
